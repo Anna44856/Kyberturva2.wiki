@@ -1,0 +1,61 @@
+# Tietoturvan määritelmä
+Tietoturvan klassiseen määritelmään kuulu 3 osa-aluetta:
+1. Luottamuksellisuus (Confidentality)
+2. Eheys (Integrity)
+3. Käytettävyys (Availability)
+
+Nykyisin ajatellan, että näiden lisäksi on huolehdittava myös
+
+4. Pääsynvalvonnasta (Access control)
+5. Kiistämättömyydestä (Nonrepudiation)
+
+## Luottamuksellisuus
+Tiedot ovat vain niihin oikeutettujen henkilöiden käytössä. -> käyttöoikeuksien hallinta
+
+## Eheys
+Tiedot ovat paikkaansa pitäviä ja liittyvät toisiinsa oikealla tavalla.
+
+## Käytettävyys
+Tiedot ovat tarvitsijan saatavilla järjellisessä ajassa. Tiedot eivät pääse häviämään tai yhteydet
+tietovarastoihin eivät katkea liianpitkäksi ajaksi.
+
+## Pääsynvalvonta
+Ulkopuoliset henkilöt eivät pääse luvatta käyttämään laitteistoja tai tietoverkkoja.
+
+# Kiistämättömyys
+Tiedetään kuka tietojärjestelmiä käyttää ja voidan osoitta kuka teki muutoksia tietoihin tai katseli niitä. -> lokijärjestelmät ja sähköinen tunnistus eli autentikaatio (autentication).
+
+# Riskien hallinta
+Tietoturvallisuuden ylläpito on osa riskienhallintaa. Siihen kuulu riskien tunnistaminen (etsiminen, assesment), niiden vaikutusten arviointi (mitä vaikuttaa, jos vahinko tapahtuu, evaluation) sekä miten riskeihin reagoidaan (counter measures.
+
+## Riskikartoitus
+Mitä vahinkoja on tapahtunut ja mitä voisi tapahtua -> realisoituneet riskit ja potentiaaliset riskit
+
+## Vaikutusten arviointi
+Mitä vahingot tapahtuminen aiheutta organisaatiolle. Luokitus apuna:
+
+* Hyväskyttävä riski -> ei vaikutusta toimintaan
+* Tavanomainen riski -> haittaa toimintaa, taloudellisia menetyksiä
+* Sietämätön riski -> toiminta keskeytyy tai päättyy kokonaan, suuria taloudellisia menetyksiä, kenties konkurssi
+
+Luokitus voi olla moniportainen tai yksinkertaistettu, kuten edellä.
+
+#Riskin realisoitumisen todennäkoisyys
+Miten usein riski todennäkoisesti realisoituu esim.
+
+* Äärimmäisen harvoin 1 pistettä
+* N. viiden vuoden sisällä 2 pistettä
+* Vuoden parin välein 3 pistettä
+* Useammin 4 pistettä
+
+![Riskienevaluointi](https://user-images.githubusercontent.com/91244659/187872990-3b230426-2e6d-48ad-b727-0fa671a8ab15.png)
+ 
+Organisaation ylin johto määrittelee hyväksyttävän riskin rajat eli kuinka yleinen tai vakutuksiltaan suuri riski voidaan hyväksyä.
+
+## Riskeihin varautuminen
+
+Riskeihin voi (ainakin ISO standartien mukaan) reagoida ainoastaan 3:lla tavalla
+
+* Hyväksytään riski, otetaan tietoisesti riski, koska vahinko on vaaraton tai äärimäisen harvinainen
+* Piennetään riskiä, tehdään varotoimenpiteitä, ettei vahinkoa sattuisi-> varaudutaan
+* Siirretään riski jonkun muun kannettavaksi -> ulkoistaminen tai vastuuvakuutukset
