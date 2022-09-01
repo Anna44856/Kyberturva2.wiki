@@ -1,3 +1,5 @@
+
+![tietojärjestelmiä](https://user-images.githubusercontent.com/91244659/187900921-aca8760a-ef17-4536-b29d-ead046e8ab7a.png)
 # Tietoturvan määritelmä
 Tietoturvan klassiseen määritelmään kuulu 3 osa-aluetta:
 1. Luottamuksellisuus (Confidentality)
