@@ -71,6 +71,6 @@ Rasekolla on n. 400 yksittäistä työasemaa, jotakin omia palvelimia sekä pilv
 Tehtävänäsi on lähteä ryhmäsi kanssa miettimään riskejä:
 
 * "Mikä tapahtuma voisi vaarantaa tietoturvallisuuden?"
-* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?"
+* "Mihin tietoturvallisuuden osa-alueeseen tai -alueisiin se vaikuttaisi?" 
 Kartoituksen apuvälineenä käytetään miellekarttoja (mind map), jolloin tapahtumien (incident) väliset yhteydet saadaan näkyviin.
 
